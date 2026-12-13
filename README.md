@@ -22,26 +22,19 @@ Baseball_project/
 ├─ scripts/
 │  ├─ p1_create_raw_keypoints.py   # 영상 → 키포인트 (.npz)  ※ 원본 영상 필요
 │  ├─ p2_create_dataset.py         # 키포인트 → 스윙 구간 30프레임 시퀀스 (학습 data/dataset/, 테스트 data/test_dataset/)
-│  ├─ p3_train.py                  # 1D-CNN 학습: --cv (클립 단위 5-fold 평가) / 옵션 없음 (최종 모델 학습·저장)
+│  ├─ p3_train.py                  # 1D-CNN 학습:(클립 단위 5-fold 평가)
 │  ├─ p1_create_test_keypoints.py  # 테스트 영상 → 키포인트 (data/test_keypoints/)  ※ 원본 영상 필요
-│  └─ p4_predict.py                # 최종 모델로 테스트 예측 (+ --show / --unity / --video)
+│  └─ p4_predict.py                # 최종 모델로 테스트 예측
 ├─ utils/
-│  └─ viser_test.py                # 3D 키포인트 뷰어 (p4 --show)
+│  └─ viser_test.py                # 3D 키포인트 뷰어
 ├─ data/
 │  ├─ clips.csv                    # 학습 클립 정보 (라벨, 출처 URL, 구간, 스윙 시작 시각)
 │  ├─ raw_keypoints/*.npz          # 학습 클립 15개의 3D 키포인트
 │  ├─ test_clips.csv               # 테스트 클립 정보 (clips.csv와 같은 열 + crop)
-│  ├─ test_keypoints/*.npz         # 테스트 클립 3개의 3D 키포인트
-│  ├─ dataset/                     # p2 출력 (실행하면 생성, 저장소에는 없음)
-│  └─ test_dataset/                # p2 출력 (실행하면 생성, 저장소에는 없음)
+│  └─ test_keypoints/*.npz         # 테스트 클립 3개의 3D 키포인트
 ├─ checkpoints/
-│  └─ final_cnn1d.pth              # 최종 모델 (p3_train.py 출력)
-└─ results/                        # 실행하면 생성 (저장소에는 없음)
-   ├─ cv_results.csv, cv_confusion.png          # p3 --cv
-   └─ test/                                      # p4
-```
+│  └─ final_cnn1d.pth              # 최종 모델 (p3_train.py 출력)                             
 
-키포인트 형식: `.npz`의 `data` 배열 (T×33, 6) = frame, landmark, x, -y, z, visibility
 
 ## 환경 설치
 
