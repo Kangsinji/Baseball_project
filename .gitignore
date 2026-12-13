@@ -1,0 +1,7 @@
+*.mp4
+__pycache__/
+.vscode/
+data/dataset/
+results/
+data/test_check/
+data/test_dataset/

@@ -1,0 +1,4 @@
+﻿label,source_url,video_id,season,game,start_sec,end_sec,swing_start_sec,crop_x1,crop_y1,crop_x2,crop_y2,view,note
+KimDoyoung,https://www.youtube.com/watch?v=5B1QuNxb5Yc,KimDoyoung_t01,2024,8.15 KIA vs 키움 (고척),14.55,18.35,17.55,0.65,0.2,0.76,0.74,center,홈런; 시즌 30호 (30-30); 정면 화면은 1.97s부터지만 학습 clips.csv처럼 스윙 3.0초 전부터 사용; 학습보다 넓게 잡힌 화면(타자가 작음); 1차 crop(x1 0.6)에서 0~75프레임 포수를 잡아 x1 0.65로 좁힘; 심판이 타자 바로 뒤에 있어 0~약 60프레임은 팔이 심판 쪽으로 끌리는 프레임 있음(스윙 시퀀스 구간 61~113은 타자)
+NohSihwan,https://www.youtube.com/watch?v=SmTknz6eJRE,NohSihwan_t01,2026,9.6 한화 vs 롯데 (사직),32.47,36.3,35.47,0.585,0.2,0.74,0.72,center,홈런; 시즌 27호; 하이라이트 00:35 부근; 홈런 첫 장면(정면 31.40~36.84s) 중 스윙 3.0초 전부터 사용; 54s 부근 옆 각도 리플레이는 쓰지 않음; 학습보다 넓게 잡힌 화면
+YangEuiji,https://www.youtube.com/watch?v=CRIWa3Z65Og,YangEuiji_t01,2024,3.26 두산 vs KT (수원),0.0,2.2,1.33,0.6,0.2,0.77,0.74,center,홈런; 01:44 이후 슬로모션은 쓰지 않음; 영상이 투구 직전 정면 화면 중간에서 시작(start 0.0); 3.00s에 화면 전환; 학습보다 넓게 잡힌 화면; 영상 fps 29.97

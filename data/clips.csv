@@ -1,0 +1,16 @@
+﻿label,source_url,video_id,season,game,start_sec,end_sec,swing_start_sec,crop_x1,crop_y1,crop_x2,crop_y2,view,note
+YangEuiji,https://www.youtube.com/watch?v=f20px1up9u0,YangEuiji_v01,2025,키움 vs 두산 (3점 홈런),13.6,15.4,14.6,0.5,0.05,0.72,0.72,center,홈런
+YangEuiji,https://www.youtube.com/watch?v=LxoJrewejnc,YangEuiji_v02,2025,6.14 키움 vs 두산,96.6,99.2,98.3,0.5,0.15,0.72,0.75,center,
+YangEuiji,https://www.youtube.com/watch?v=gG8y2OKYWdw,YangEuiji_v03,2025,8.6 두산 vs LG,16.9,20.9,19.9,0.52,0.15,0.74,0.78,center,만루 홈런
+YangEuiji,https://www.youtube.com/watch?v=YiwLJG4g5VY,YangEuiji_v04,2025,8.8 두산 vs 키움,174.3,175.7,174.7,0.54,0.25,0.78,0.75,center,홈런
+YangEuiji,https://www.youtube.com/watch?v=C4vFCwnRB3o,YangEuiji_v05,2025,9.4 두산 vs NC,6.1,8.7,7.9,0.5,0.15,0.72,0.72,center,홈런
+NohSihwan,https://www.youtube.com/watch?v=38JCbvMsqMc,NohSihwan_v01,2025,4.16 한화 vs SSG,29.2,33.2,32.2,0.57,0.2,0.78,0.75,center,홈런
+NohSihwan,https://www.youtube.com/watch?v=V_1j2d5aMQo,NohSihwan_v02,2025,4.19 NC vs 한화,7.4,11.2,10.4,0.625,0.12,0.745,0.68,center,홈런; 1차 crop에서 포수를 잡아 박스 왼쪽을 좁힘
+NohSihwan,https://www.youtube.com/watch?v=gfllVzhCkm8,NohSihwan_v03,2025,7.22 한화 vs 두산,11.6,15.6,14.6,0.6,0.13,0.82,0.78,center,홈런; 카메라가 오른쪽으로 움직여 타자 오른쪽이 박스 밖으로 잘림 → 박스를 오른쪽으로 옮김
+NohSihwan,https://www.youtube.com/watch?v=55S3vd3OyOQ,NohSihwan_v04,2025,7.30 삼성 vs 한화,151.2,152.9,151.9,0.53,0.18,0.76,0.74,center,홈런 (영상 앞부분 6~9초 타자는 리베라토라 교체)
+NohSihwan,https://www.youtube.com/watch?v=llcrANbkLFk,NohSihwan_v05,2025,9.16 한화 vs KIA,10.9,14.7,13.9,0.52,0.1,0.72,0.72,center,홈런
+KimDoyoung,https://www.youtube.com/watch?v=u5b75FGSC4U,KimDoyoung_v01,2026,4.29 KIA vs NC,0.0,3.1,2.1,0.5,0.15,0.7,0.68,center,영상이 와인드업 중에 시작
+KimDoyoung,https://www.youtube.com/watch?v=ha2-8Gqt9xY,KimDoyoung_v02,2026,6.7 삼성 vs KIA,0.6,4.4,3.6,0.5,0.15,0.7,0.7,center,
+KimDoyoung,https://www.youtube.com/watch?v=iyq5-e9wick,KimDoyoung_v03,2026,7.30 KIA vs 삼성,2.6,4.9,4.2,0.5,0.1,0.72,0.72,center,홈런
+KimDoyoung,https://www.youtube.com/watch?v=OFVmzyMQVD0,KimDoyoung_v04,2026,8.26 롯데 vs KIA,0.6,4.4,3.6,0.52,0.15,0.72,0.72,center,
+KimDoyoung,https://www.youtube.com/watch?v=xGqay4WCKPY,KimDoyoung_v06,2026,10.6 삼성 vs KIA,2.3,4.5,3.5,0.525,0.08,0.7,0.66,center,홈런; v05(포수가 타자와 겹쳐 crop으로 해결 불가)를 대체한 백업 영상

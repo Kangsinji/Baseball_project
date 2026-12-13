@@ -1,0 +1,24 @@
+name: ai_ml_final
+# 실행 확인 환경: Python 3.9.25 (이 파일로 만든 새 환경 3.9.23에서도 같은 결과), Windows 11, CPU (torch 2.8.0+cpu)
+# 버전은 requirements.txt와 같음
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+
+  - pip:
+      # p2·p3
+      - numpy==1.26.4
+      - pandas==2.3.3
+      - matplotlib==3.9.4
+      - torch==2.8.0
+      # p1 (영상 → 키포인트)
+      - mediapipe==0.10.21
+      - opencv-contrib-python==4.11.0.86   # mediapipe가 설치하는 OpenCV (cv2)
+      - protobuf==4.25.9                   # mediapipe 의존성 (protobuf<5)
+      - pytubefix==11.2.1
+      - tqdm==4.70.1
+      # utils/viser_test.py
+      - viser==1.1.1
