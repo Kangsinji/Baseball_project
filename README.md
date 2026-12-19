@@ -37,7 +37,6 @@ Baseball_project/
 
 
 
-
 | 용도 | 패키지 (environment.yml, requirements.txt와 같은 버전) |
 |---|---|
 | p2·p3·p4 | numpy 1.26.4, pandas 2.3.3, matplotlib 3.9.4, torch 2.8.0 |
@@ -82,7 +81,7 @@ python scripts/p4_predict.py
 
 ```bash
 python scripts/p4_predict.py --video                    # 데모 영상 → results/test/demo.mp4 (1280×720, 30fps, H.264, 약 61초)
-python scripts/p4_predict.py --show KimDoyoung_t01     # 3D 키포인트 재생 → 브라우저에서 http://localhost:8080 (Ctrl+C로 종료)
+python scripts/p4_predict.py --show KimDoyoung_t01     # 3D 키포인트 재생
 python scripts/p4_predict.py --unity                    # Unity용 CSV → data/output/<클립>_<예측>.csv
 ```
 
