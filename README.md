@@ -36,18 +36,7 @@ Baseball_project/
 │  └─ final_cnn1d.pth              # 최종 모델 (p3_train.py 출력)                             
 
 
-## 환경 설치
 
-Python 3.9.25, Windows 11, CPU에서 실행을 확인했다. `environment.yml`로 새로 만든 환경(Python 3.9.23)에서도 p2·p3 결과가 같았다.
-
-```bash
-# conda
-conda env create -f environment.yml
-conda activate ai_ml_final
-
-# 또는 pip
-pip install -r requirements.txt
-```
 
 | 용도 | 패키지 (environment.yml, requirements.txt와 같은 버전) |
 |---|---|
