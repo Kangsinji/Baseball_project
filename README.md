@@ -101,7 +101,7 @@ python scripts/p4_predict.py --unity                    # Unity용 CSV → data/
 - `--video`는 다시 예측한 결과가 저장된 `results/test/test_seq_preds.csv`와 다르면 영상을 만들지 않고 멈춘다. 그래서 그 전에 `python scripts/p4_predict.py`를 한 번 실행해야 한다.
 - 데모 영상 구성: 시작 자막 → 클립마다(양의지 → 노시환 → 김도영) 제목, 실제 속도 재생(2D 뼈대, 정답), 스윙 구간 시퀀스 6개를 0.5배속으로(세 선수 확률 막대, 예측과 맞음 ✓ / 틀림 ✗·빨간 테두리), 클립 결과 카드.
 
-## 결과 (CPU 기준)
+## 결과
 
 ### 검증 (클립 단위 5-fold)
 
